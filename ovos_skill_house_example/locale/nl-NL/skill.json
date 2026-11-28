@@ -1,0 +1,10 @@
+{
+  "name": "The house",
+  "description": "Good night turns off the light through Home Assistant, and the temperature outside comes from the web (Open-Meteo, here for Copenhagen – change the address to your own place). And when an automation in Home Assistant sends emkay.ha.doorbell (action ovos.send_message), Emkay says someone is at the door. Ask “how is your battery”, and when the charger goes in, it says thanks (the device's sensors).",
+  "examples": [
+    "welterusten huis",
+    "hoe warm is het buiten",
+    "hoe warm is het binnen",
+    "hoe vol is je batterij"
+  ]
+}

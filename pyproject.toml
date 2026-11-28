@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ovos-skill-house-example"
+version = "0.1.0"
+description = "Good night turns off the light through Home Assistant, and the temperature outside comes from the web (Open-Meteo, here for Copenhagen – change the address to your own place). And when an automation in Home Assistant sends emkay.ha.doorbell (action ovos.send_message), Emkay says someone is at the door. Ask “how is your battery”, and when the charger goes in, it says thanks (the device's sensors)."
+readme = "README.md"
+license = {text = "Apache-2.0"}
+authors = [{name = "emkay-voice"}]
+requires-python = ">=3.10"
+keywords = ["ovos", "openvoiceos", "skill", "emkay", "emkay-blocks"]
+dependencies = [
+    "ovos-workshop>=0.0.15,<10.0.0",
+    "requests",
+]
+
+# how OpenVoiceOS finds the skill: "<skill id>" = "<package>:<class>"
+[project.entry-points."opm.skill"]
+"ovos-skill-house-example.emkay-voice" = "ovos_skill_house_example:TheHouseSkill"
+
+[tool.setuptools]
+packages = ["ovos_skill_house_example"]
+
+[tool.setuptools.package-data]
+ovos_skill_house_example = ["locale/**/*"]

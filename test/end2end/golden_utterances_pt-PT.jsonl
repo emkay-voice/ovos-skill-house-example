@@ -1,0 +1,6 @@
+{"skill_id":"ovos-skill-house-example.emkay-voice","utterance":"boa noite casa","lang":"pt-PT","intent_label":"good_night_house.intent"}
+{"skill_id":"ovos-skill-house-example.emkay-voice","utterance":"vamos para a cama","lang":"pt-PT","intent_label":"good_night_house.intent"}
+{"skill_id":"ovos-skill-house-example.emkay-voice","utterance":"que temperatura está lá fora","lang":"pt-PT","intent_label":"how_warm_is_it_outside.intent"}
+{"skill_id":"ovos-skill-house-example.emkay-voice","utterance":"qual é a temperatura lá fora","lang":"pt-PT","intent_label":"how_warm_is_it_outside.intent"}
+{"skill_id":"ovos-skill-house-example.emkay-voice","utterance":"que temperatura está dentro de casa","lang":"pt-PT","intent_label":"how_warm_is_it_inside.intent"}
+{"skill_id":"ovos-skill-house-example.emkay-voice","utterance":"como está a tua bateria","lang":"pt-PT","intent_label":"how_is_your_battery.intent"}

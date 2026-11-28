@@ -1,0 +1,6 @@
+{"skill_id":"ovos-skill-house-example.emkay-voice","utterance":"godnat huset","lang":"da-DK","intent_label":"good_night_house.intent"}
+{"skill_id":"ovos-skill-house-example.emkay-voice","utterance":"vi går i seng","lang":"da-DK","intent_label":"good_night_house.intent"}
+{"skill_id":"ovos-skill-house-example.emkay-voice","utterance":"hvor varmt er det ude","lang":"da-DK","intent_label":"how_warm_is_it_outside.intent"}
+{"skill_id":"ovos-skill-house-example.emkay-voice","utterance":"hvad er temperaturen ude","lang":"da-DK","intent_label":"how_warm_is_it_outside.intent"}
+{"skill_id":"ovos-skill-house-example.emkay-voice","utterance":"hvor varmt er det inde","lang":"da-DK","intent_label":"how_warm_is_it_inside.intent"}
+{"skill_id":"ovos-skill-house-example.emkay-voice","utterance":"hvordan har dit batteri det","lang":"da-DK","intent_label":"how_is_your_battery.intent"}

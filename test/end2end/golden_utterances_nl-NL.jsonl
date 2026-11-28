@@ -1,0 +1,6 @@
+{"skill_id":"ovos-skill-house-example.emkay-voice","utterance":"welterusten huis","lang":"nl-NL","intent_label":"good_night_house.intent"}
+{"skill_id":"ovos-skill-house-example.emkay-voice","utterance":"we gaan naar bed","lang":"nl-NL","intent_label":"good_night_house.intent"}
+{"skill_id":"ovos-skill-house-example.emkay-voice","utterance":"hoe warm is het buiten","lang":"nl-NL","intent_label":"how_warm_is_it_outside.intent"}
+{"skill_id":"ovos-skill-house-example.emkay-voice","utterance":"wat is de temperatuur buiten","lang":"nl-NL","intent_label":"how_warm_is_it_outside.intent"}
+{"skill_id":"ovos-skill-house-example.emkay-voice","utterance":"hoe warm is het binnen","lang":"nl-NL","intent_label":"how_warm_is_it_inside.intent"}
+{"skill_id":"ovos-skill-house-example.emkay-voice","utterance":"hoe vol is je batterij","lang":"nl-NL","intent_label":"how_is_your_battery.intent"}
