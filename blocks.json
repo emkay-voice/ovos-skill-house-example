@@ -25,14 +25,12 @@
    "blocks": [
     {
      "type": "emkay_when_said",
-     "id": "jYV){;[YOsF+$I(meygA",
      "x": 30,
      "y": 30,
      "inputs": {
       "SENTENCES": {
        "block": {
         "type": "emkay_sentence",
-        "id": "}T!9f0]NgEP#In}C19pH",
         "data": "{\"da-DK\": \"godnat huset\", \"en-US\": \"good night house\", \"de-DE\": \"gute nacht haus\", \"nl-NL\": \"welterusten huis\", \"fr-FR\": \"bonne nuit la maison\", \"es-ES\": \"buenas noches casa\", \"it-IT\": \"buonanotte casa\", \"pt-BR\": \"boa noite casa\", \"pt-PT\": \"boa noite casa\", \"ca-ES\": \"bona nit casa\", \"gl-ES\": \"boas noites casa\", \"eu-ES\": \"gabon etxea\"}",
         "fields": {
          "TEXT": "hello"
@@ -40,7 +38,6 @@
         "next": {
          "block": {
           "type": "emkay_sentence",
-          "id": "^/7HCJI(cJMhn0J5W+dW",
           "data": "{\"da-DK\": \"vi går i seng\", \"en-US\": \"we are going to bed\", \"de-DE\": \"wir gehen ins bett\", \"nl-NL\": \"we gaan naar bed\", \"fr-FR\": \"on va se coucher\", \"es-ES\": \"nos vamos a la cama\", \"it-IT\": \"andiamo a letto\", \"pt-BR\": \"vamos dormir\", \"pt-PT\": \"vamos para a cama\", \"ca-ES\": \"anem a dormir\", \"gl-ES\": \"imos para a cama\", \"eu-ES\": \"ohera goaz\"}",
           "fields": {
            "TEXT": "hello"
@@ -52,7 +49,6 @@
       "DO": {
        "block": {
         "type": "emkay_home_assistant",
-        "id": "+I-HlMXk^#AvBON{9MA?",
         "data": "{\"da-DK\": \"sluk lyset i stuen\", \"en-US\": \"turn off the lights in the living room\", \"de-DE\": \"schalte das licht im wohnzimmer aus\", \"nl-NL\": \"doe het licht in de woonkamer uit\", \"fr-FR\": \"éteins la lumière du salon\", \"es-ES\": \"apaga la luz del salón\", \"it-IT\": \"spegni la luce in soggiorno\", \"pt-BR\": \"apague a luz da sala\", \"pt-PT\": \"apaga a luz da sala\", \"ca-ES\": \"apaga el llum de la sala\", \"gl-ES\": \"apaga a luz da sala\", \"eu-ES\": \"itzali egongelako argia\"}",
         "fields": {
          "TEXT": "turn off the lights in the living room"
@@ -60,7 +56,6 @@
         "next": {
          "block": {
           "type": "emkay_say",
-          "id": "%BZ9,.VftMK5W,%ysH/g",
           "data": "{\"da-DK\": \"Sov godt!\", \"en-US\": \"Sleep well!\", \"de-DE\": \"Schlaf gut!\", \"nl-NL\": \"Slaap lekker!\", \"fr-FR\": \"Dors bien !\", \"es-ES\": \"¡Que duermas bien!\", \"it-IT\": \"Dormi bene!\", \"pt-BR\": \"Durma bem!\", \"pt-PT\": \"Dorme bem!\", \"ca-ES\": \"Que dormis bé!\", \"gl-ES\": \"Que durmas ben!\", \"eu-ES\": \"Lo ondo!\"}",
           "fields": {
            "TEXT": "Sleep well!"
@@ -73,14 +68,12 @@
     },
     {
      "type": "emkay_when_said",
-     "id": "yUgWAu42AM~%Nit}H+{?",
      "x": 30,
      "y": 260,
      "inputs": {
       "SENTENCES": {
        "block": {
         "type": "emkay_sentence",
-        "id": "rm+onZkZR2HEBD4bzktB",
         "data": "{\"da-DK\": \"hvor varmt er det ude\", \"en-US\": \"how warm is it outside\", \"de-DE\": \"wie warm ist es draußen\", \"nl-NL\": \"hoe warm is het buiten\", \"fr-FR\": \"quelle température fait-il dehors\", \"es-ES\": \"qué temperatura hace fuera\", \"it-IT\": \"quanto fa caldo fuori\", \"pt-BR\": \"qual a temperatura lá fora\", \"pt-PT\": \"que temperatura está lá fora\", \"ca-ES\": \"quina temperatura fa a fora\", \"gl-ES\": \"que temperatura fai fóra\", \"eu-ES\": \"zenbat gradu daude kanpoan\"}",
         "fields": {
          "TEXT": "hello"
@@ -88,7 +81,6 @@
         "next": {
          "block": {
           "type": "emkay_sentence",
-          "id": "sCmj7f0;{nd`.t~#if/M",
           "data": "{\"da-DK\": \"hvad er temperaturen ude\", \"en-US\": \"what is the temperature outside\", \"de-DE\": \"wie ist die temperatur draußen\", \"nl-NL\": \"wat is de temperatuur buiten\", \"fr-FR\": \"quelle est la température dehors\", \"es-ES\": \"cuál es la temperatura fuera\", \"it-IT\": \"qual è la temperatura fuori\", \"pt-BR\": \"qual é a temperatura lá fora\", \"pt-PT\": \"qual é a temperatura lá fora\", \"ca-ES\": \"quina és la temperatura a fora\", \"gl-ES\": \"cal é a temperatura fóra\", \"eu-ES\": \"zein da kanpoko tenperatura\"}",
           "fields": {
            "TEXT": "hello"
@@ -100,7 +92,6 @@
       "DO": {
        "block": {
         "type": "variables_set",
-        "id": ";$)AtOAeEuIn!4F@7=5s",
         "fields": {
          "VAR": {
           "id": "v_temp"
@@ -110,12 +101,10 @@
          "VALUE": {
           "block": {
            "type": "emkay_from_the_web",
-           "id": "vFQBiDtOFm`/5o+md_f6",
            "inputs": {
             "URL": {
              "shadow": {
               "type": "text",
-              "id": "?Iw3i*APih/Xpfh~|:N|",
               "fields": {
                "TEXT": "https://api.open-meteo.com/v1/forecast?latitude=55.68&longitude=12.57&current=temperature_2m"
               }
@@ -124,7 +113,6 @@
             "PATH": {
              "shadow": {
               "type": "text",
-              "id": "Gs,*dckS/TocAKAsd|^I",
               "fields": {
                "TEXT": "current.temperature_2m"
               }
@@ -137,7 +125,6 @@
         "next": {
          "block": {
           "type": "emkay_say",
-          "id": "}~5Qf6$VT4,u2.,@^i3c",
           "data": "{\"da-DK\": \"Det er {temp} grader ude.\", \"en-US\": \"It's {temp} degrees outside.\", \"de-DE\": \"Draußen sind es {temp} Grad.\", \"nl-NL\": \"Het is buiten {temp} graden.\", \"fr-FR\": \"Il fait {temp} degrés dehors.\", \"es-ES\": \"Fuera hace {temp} grados.\", \"it-IT\": \"Fuori ci sono {temp} gradi.\", \"pt-BR\": \"Lá fora está {temp} graus.\", \"pt-PT\": \"Lá fora estão {temp} graus.\", \"ca-ES\": \"A fora fa {temp} graus.\", \"gl-ES\": \"Fóra fai {temp} graos.\", \"eu-ES\": \"Kanpoan {temp} gradu daude.\"}",
           "fields": {
            "TEXT": "It's {temp} degrees outside."
@@ -150,14 +137,12 @@
     },
     {
      "type": "emkay_when_said",
-     "id": "o|0r$;mrH(E*-mc^ptX.",
      "x": 30,
      "y": 520,
      "inputs": {
       "SENTENCES": {
        "block": {
         "type": "emkay_sentence",
-        "id": "|ofQL1`T)H[$XH!Ly}o:",
         "data": "{\"da-DK\": \"hvor varmt er det inde\", \"en-US\": \"how warm is it inside\", \"de-DE\": \"wie warm ist es drinnen\", \"nl-NL\": \"hoe warm is het binnen\", \"fr-FR\": \"quelle température fait-il dedans\", \"es-ES\": \"qué temperatura hace dentro\", \"it-IT\": \"quanto fa caldo dentro\", \"pt-BR\": \"qual a temperatura dentro de casa\", \"pt-PT\": \"que temperatura está dentro de casa\", \"ca-ES\": \"quina temperatura fa a dins\", \"gl-ES\": \"que temperatura fai dentro\", \"eu-ES\": \"zenbat gradu daude barruan\"}",
         "fields": {
          "TEXT": "hello"
@@ -167,7 +152,6 @@
       "DO": {
        "block": {
         "type": "variables_set",
-        "id": "o6Gt*ENs30a`t^4Cp*7y",
         "fields": {
          "VAR": {
           "id": "v_inside"
@@ -177,7 +161,6 @@
          "VALUE": {
           "block": {
            "type": "emkay_home_assistant_answer",
-           "id": "N|l^(onQiVoEU+~Et6L|",
            "data": "{\"da-DK\": \"hvad er temperaturen i stuen\", \"en-US\": \"what is the temperature in the living room\", \"de-DE\": \"wie warm ist es im wohnzimmer\", \"nl-NL\": \"wat is de temperatuur in de woonkamer\", \"fr-FR\": \"quelle est la température dans le salon\", \"es-ES\": \"cuál es la temperatura en el salón\", \"it-IT\": \"qual è la temperatura in soggiorno\", \"pt-BR\": \"qual é a temperatura na sala\", \"pt-PT\": \"qual é a temperatura na sala\", \"ca-ES\": \"quina temperatura fa a la sala\", \"gl-ES\": \"cal é a temperatura na sala\", \"eu-ES\": \"zein da egongelako tenperatura\"}",
            "fields": {
             "TEXT": "what is the temperature in the living room"
@@ -188,7 +171,6 @@
         "next": {
          "block": {
           "type": "controls_if",
-          "id": "sJ?VC+[m}h^B]r`}OLtX",
           "extraState": {
            "hasElse": true
           },
@@ -196,12 +178,10 @@
            "IF0": {
             "block": {
              "type": "text_isEmpty",
-             "id": "N5-76o#oT.E`o=jjm$fb",
              "inputs": {
               "VALUE": {
                "block": {
                 "type": "variables_get",
-                "id": "+=AWd5?KYA^`j8Aw10pm",
                 "fields": {
                  "VAR": {
                   "id": "v_inside"
@@ -215,7 +195,6 @@
            "DO0": {
             "block": {
              "type": "emkay_say",
-             "id": "Z).t:58m-xR]3SloeBAi",
              "data": "{\"da-DK\": \"Jeg fik ikke svar fra Home Assistant. Er Emkay forbundet til den?\", \"en-US\": \"I got no answer from Home Assistant. Is Emkay connected to it?\", \"de-DE\": \"Ich habe keine Antwort von Home Assistant bekommen. Ist Emkay damit verbunden?\", \"nl-NL\": \"Ik kreeg geen antwoord van Home Assistant. Is Emkay ermee verbonden?\", \"fr-FR\": \"Je n'ai pas eu de réponse de Home Assistant. Emkay y est-il connecté ?\", \"es-ES\": \"No obtuve respuesta de Home Assistant. ¿Está Emkay conectado?\", \"it-IT\": \"Non ho avuto risposta da Home Assistant. Emkay è collegato?\", \"pt-BR\": \"Não recebi resposta do Home Assistant. O Emkay está conectado a ele?\", \"pt-PT\": \"Não recebi resposta do Home Assistant. O Emkay está ligado a ele?\", \"ca-ES\": \"No he rebut resposta del Home Assistant. L'Emkay hi està connectat?\", \"gl-ES\": \"Non recibín resposta de Home Assistant. O Emkay está conectado?\", \"eu-ES\": \"Ez dut Home Assistant-en erantzunik jaso. Emkay konektatuta dago?\"}",
              "fields": {
               "TEXT": "I got no answer from Home Assistant. Is Emkay connected to it?"
@@ -225,7 +204,6 @@
            "ELSE": {
             "block": {
              "type": "emkay_say",
-             "id": "D|RblMQqbP:1?s=u}?9+",
              "data": "{\"da-DK\": \"{inside}\", \"en-US\": \"{inside}\", \"de-DE\": \"{inside}\", \"nl-NL\": \"{inside}\", \"fr-FR\": \"{inside}\", \"es-ES\": \"{inside}\", \"it-IT\": \"{inside}\", \"pt-BR\": \"{inside}\", \"pt-PT\": \"{inside}\", \"ca-ES\": \"{inside}\", \"gl-ES\": \"{inside}\", \"eu-ES\": \"{inside}\"}",
              "fields": {
               "TEXT": "{inside}"
@@ -241,7 +219,6 @@
     },
     {
      "type": "emkay_when_ha",
-     "id": "fBMOppW%AHq$ssI@l%d-",
      "x": 30,
      "y": 600,
      "fields": {
@@ -251,14 +228,12 @@
       "DO": {
        "block": {
         "type": "emkay_sound",
-        "id": "4*mP1+Cv$4DXbZvxMoX#",
         "fields": {
          "SOUND": "doorbell"
         },
         "next": {
          "block": {
           "type": "emkay_say",
-          "id": "TrB~:_ajm=~xAz2?r!c)",
           "data": "{\"en-US\": \"Someone is at the door!\", \"da-DK\": \"Der er nogen ved døren!\", \"de-DE\": \"Jemand ist an der Tür!\", \"nl-NL\": \"Er staat iemand voor de deur!\", \"fr-FR\": \"Quelqu'un est à la porte !\", \"es-ES\": \"¡Hay alguien en la puerta!\", \"it-IT\": \"C'è qualcuno alla porta!\", \"pt-BR\": \"Tem alguém na porta!\", \"pt-PT\": \"Está alguém à porta!\", \"ca-ES\": \"Hi ha algú a la porta!\", \"gl-ES\": \"Hai alguén na porta!\", \"eu-ES\": \"Norbait dago atean!\"}",
           "fields": {
            "TEXT": "Someone is at the door!"
@@ -271,14 +246,12 @@
     },
     {
      "type": "emkay_when_said",
-     "id": "DF]hOM^dqN.Kc/9K5_WF",
      "x": 480,
      "y": 600,
      "inputs": {
       "SENTENCES": {
        "block": {
         "type": "emkay_sentence",
-        "id": "Zh50)$8FM+/[r5$83ey8",
         "data": "{\"en-US\": \"how is your battery\", \"da-DK\": \"hvordan har dit batteri det\", \"de-DE\": \"wie voll ist dein akku\", \"nl-NL\": \"hoe vol is je batterij\", \"fr-FR\": \"comment va ta batterie\", \"es-ES\": \"cómo va tu batería\", \"it-IT\": \"come sta la tua batteria\", \"pt-BR\": \"como está sua bateria\", \"pt-PT\": \"como está a tua bateria\", \"ca-ES\": \"com va la teva bateria\", \"gl-ES\": \"como vai a túa batería\", \"eu-ES\": \"nola dago zure bateria\"}",
         "fields": {
          "TEXT": "how is your battery"
@@ -288,7 +261,6 @@
       "DO": {
        "block": {
         "type": "variables_set",
-        "id": ";nXSsbnvmY+XldVuo#-=",
         "fields": {
          "VAR": {
           "id": "v_battery"
@@ -298,7 +270,6 @@
          "VALUE": {
           "block": {
            "type": "emkay_sensor",
-           "id": "VPT0n.p-2nURmDX`)=/4",
            "fields": {
             "SENSOR": "battery_percent"
            }
@@ -308,7 +279,6 @@
         "next": {
          "block": {
           "type": "emkay_say",
-          "id": "iu9Q:s-e-Ibecp{|8ARj",
           "data": "{\"en-US\": \"My battery is at {battery} percent.\", \"da-DK\": \"Mit batteri er på {battery} procent.\", \"de-DE\": \"Mein Akku ist bei {battery} Prozent.\", \"nl-NL\": \"Mijn batterij staat op {battery} procent.\", \"fr-FR\": \"Ma batterie est à {battery} pour cent.\", \"es-ES\": \"Mi batería está al {battery} por ciento.\", \"it-IT\": \"La mia batteria è al {battery} per cento.\", \"pt-BR\": \"Minha bateria está em {battery} por cento.\", \"pt-PT\": \"A minha bateria está a {battery} por cento.\", \"ca-ES\": \"La meva bateria és al {battery} per cent.\", \"gl-ES\": \"A miña batería está ao {battery} por cento.\", \"eu-ES\": \"Nire bateria ehuneko {battery}ean dago.\"}",
           "fields": {
            "TEXT": "My battery is at {battery} percent."
@@ -321,7 +291,6 @@
     },
     {
      "type": "emkay_when_sensor",
-     "id": "-H;$g?2TpFhv`ze;!2%l",
      "x": 480,
      "y": 800,
      "fields": {
@@ -331,12 +300,10 @@
       "DO": {
        "block": {
         "type": "controls_if",
-        "id": "i]6tCHT1JCB]Bfj[mGNl",
         "inputs": {
          "IF0": {
           "block": {
            "type": "emkay_message_data",
-           "id": "vEk|9y5NO49g%V9]zG3p",
            "fields": {
             "KEY": "state"
            }
@@ -345,7 +312,6 @@
          "DO0": {
           "block": {
            "type": "emkay_say",
-           "id": "G#N6HMd01q4BK!6jozp{",
            "data": "{\"en-US\": \"Thanks for the charge!\", \"da-DK\": \"Tak for strømmen!\", \"de-DE\": \"Danke für den Strom!\", \"nl-NL\": \"Bedankt voor de stroom!\", \"fr-FR\": \"Merci pour la recharge !\", \"es-ES\": \"¡Gracias por la carga!\", \"it-IT\": \"Grazie per la ricarica!\", \"pt-BR\": \"Valeu pela carga!\", \"pt-PT\": \"Obrigado pela carga!\", \"ca-ES\": \"Gràcies per la càrrega!\", \"gl-ES\": \"Grazas pola carga!\", \"eu-ES\": \"Eskerrik asko kargagatik!\"}",
            "fields": {
             "TEXT": "Thanks for the charge!"
