@@ -7,5 +7,5 @@
     "hoe warm is het binnen",
     "hoe vol is je batterij"
   ],
-  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-house-example/main/icon.png"
+  "icon": "icon.svg"
 }

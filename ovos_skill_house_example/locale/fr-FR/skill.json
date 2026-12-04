@@ -7,5 +7,5 @@
     "quelle température fait-il dedans",
     "comment va ta batterie"
   ],
-  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-house-example/main/icon.png"
+  "icon": "icon.svg"
 }

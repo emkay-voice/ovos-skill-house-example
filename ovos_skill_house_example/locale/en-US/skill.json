@@ -7,5 +7,5 @@
     "how warm is it inside",
     "how is your battery"
   ],
-  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-house-example/main/icon.png"
+  "icon": "icon.svg"
 }
