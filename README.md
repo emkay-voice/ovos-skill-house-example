@@ -1,4 +1,4 @@
-# The house
+# <img src='icon.png' card_color='#22a7f0' width='50' height='50' style='vertical-align:bottom'/> The house
 
 Good night turns off the light through Home Assistant, and the temperature outside comes from the web (Open-Meteo, here for Copenhagen – change the address to your own place). And when an automation in Home Assistant sends emkay.ha.doorbell (action ovos.send_message), Emkay says someone is at the door. Ask “how is your battery”, and when the charger goes in, it says thanks (the device's sensors).
 
@@ -24,3 +24,7 @@ Install: `pip install git+https://github.com/emkay-voice/ovos-skill-house-exampl
 One of Emkay Blocks' examples – [open it as blocks](https://blocks.emkay.ai/?example=house), or start your own from it in
 Emkay Code (*Emkay: New skill…*). This repository is made from the example by Emkay Blocks' CI
 ([emkay-voice/blocks](https://github.com/emkay-voice/blocks/blob/main/examples/house.json)): change it there.
+
+## License
+
+Apache-2.0

@@ -6,5 +6,6 @@
     "quanto fa caldo fuori",
     "quanto fa caldo dentro",
     "come sta la tua batteria"
-  ]
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-house-example/main/icon.png"
 }
