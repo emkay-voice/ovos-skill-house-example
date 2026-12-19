@@ -1,0 +1,25 @@
+# The bus messages this skill sends and hears – made by Emkay Blocks from the skill's blocks,
+# read by the Emkay technical manual (emkay.ai/technical-manual).
+# Format: github.com/emkay-voice/design/blob/main/guide/bus.md
+
+emits:
+  "ovos.assist.process":
+    when: "Home Assistant's answer to a sentence, as if someone said it to Assist – \"\" if none"
+    reply: "ovos.assist.process.response"
+  "ovos.midi.events":
+    when: "play a sound from the little library, and wait while it sounds – on Emkay's synth (ovos-phal-plugin-midi)"
+  "ovos.phal.sensor.get":
+    when: "a reading of the device's own sensors (ovos.phal.sensor.get) – \"\" when there is none"
+    reply: "ovos.phal.sensor.get.response"
+
+listens:
+  "emkay.ha.doorbell":
+    does: "the skill's \"when …\" blocks run – Home Assistant: action ovos.send_message"
+  "ovos.assist.process.response":
+    does: "the answer to ovos.assist.process"
+  "ovos.phal.binary_sensor":
+    does: "a block in the skill reacts to it"
+  "ovos.phal.sensor":
+    does: "the skill's \"when …\" blocks run – the device's sensors (ovos-phal-plugin-browser)"
+  "ovos.phal.sensor.get.response":
+    does: "the answer to ovos.phal.sensor.get"
